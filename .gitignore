@@ -1,0 +1,52 @@
+# main
+vs/
+bin/
+
+# 
+# # mode.js-ts -react :
+# 
+
+# Ignore node_modules directory
+node_modules/
+dist
+
+# Ignore log files
+logs/
+*.log
+
+# Ignore environment variable files
+.env
+
+# package-json
+package-lock.json
+
+# 
+# # Python.py :
+# 
+
+
+
+# me
+doc/
+
+# Editor directories and files
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ----------------------------------------------------------------------
+# כוכבית - פירושו כל מה שמסתיים בסיומת הזאת - לא להעלות
+
+# סימן השאלה - מגיע להתוות תו בודד ולא משנה איזה לדוגמא
+# *.sw?
+# *.swa
+# *.swb
+# וכן הלאה
+
+# מצורף מסמך דקומנטציה של GIT להסבר
+# https://git-scm.com/docs/gitignore#_pattern_format
+# ----------------------------------------------------------------------
